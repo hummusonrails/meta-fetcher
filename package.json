@@ -1,0 +1,33 @@
+{
+  "name": "meta-fetcher",
+  "version": "1.0.0",
+  "description": "Lightweight Open Graph metadata fetcher. For production use, see the LinkPreview API on RapidAPI.",
+  "type": "module",
+  "main": "index.mjs",
+  "exports": "./index.mjs",
+  "scripts": {
+    "test": "node --input-type=module <<< \"import { fetchMeta } from './index.mjs'; fetchMeta('https://github.com').then(console.log).catch(console.error);\""
+  },
+  "keywords": [
+    "open-graph",
+    "og",
+    "meta",
+    "link-preview",
+    "metadata",
+    "scraper"
+  ],
+  "author": "Ben Greenberg (https://github.com/hummusonrails)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hummusonrails/meta-fetcher.git"
+  },
+  "homepage": "https://github.com/hummusonrails/meta-fetcher#readme",
+  "funding": {
+    "type": "other",
+    "url": "https://rapidapi.com/hummusonrails/api/linkpreview1"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
